@@ -1,2 +1,5 @@
-# adaptive-study-environment
-studying sucks, might as well make it more comfortable!
+# Adaptive-Study-Environment
+
+Custom smart-room ecosystem built using ESP32 microcontrollers.
+
+Beginner project!
